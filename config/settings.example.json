@@ -1,0 +1,10 @@
+{
+  "name": "OZKIU Community",
+  "ollama": {
+    "model": "qwen3:0.6b",
+    "url": "http://127.0.0.1:11434",
+    "think": false,
+    "temperature": 0.4,
+    "num_ctx": 2048
+  }
+}
