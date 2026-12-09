@@ -28,4 +28,15 @@ python3 -m unittest discover -s tests -v
 
 La memoria no está cifrada; no incluyas datos sensibles. La eliminación lógica de recuerdos no implica borrado seguro de archivos o respaldos. Esta edición está diseñada para un usuario local de confianza, no para exposición pública.
 
-Las pruebas no ejecutan un modelo real. Falta validar una instalación limpia y una consulta real en Raspberry Pi. La licencia de redistribución está pendiente de decisión: mantener la edición privada por ahora.
+Las pruebas no ejecutan un modelo real. La inferencia local fue validada en Raspberry Pi 4 con Qwen3 0.6B. Queda pendiente una instalación desde un sistema limpio.
+
+
+## Licencia
+
+Copyright (C) 2026 Jesus Nava.
+
+OZKIU Community se distribuye bajo AGPL-3.0-only.
+Consulta el archivo [LICENSE](../LICENSE).
+
+El producto privado OZKIU no queda licenciado
+por este repositorio.

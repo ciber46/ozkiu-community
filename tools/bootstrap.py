@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Jesus Nava
+# SPDX-License-Identifier: AGPL-3.0-only
+
 """Create missing local configuration; never install or modify services."""
 import os
 from pathlib import Path

@@ -45,7 +45,7 @@ python3 -m unittest discover -s tests -v
 python3 -m compileall -q core tools tests main.py
 ```
 
-Tests use temporary directories and a mocked Ollama response; no real model or hardware is required. Live Ollama inference and fresh Raspberry Pi installation remain to be validated for this edition.
+Tests use temporary directories and a mocked Ollama response; no real model or hardware is required. Local inference was validated on Raspberry Pi 4 using Qwen3 0.6B. Full clean-system installation testing remains pending.
 
 ## Roadmap
 
@@ -55,4 +55,13 @@ Tests use temporary directories and a mocked Ollama response; no real model or h
 
 ## License and status
 
-Private development preview. A redistribution license has not been selected. Do not publish or distribute this package until the maintainer confirms rights and chooses a compatible license. No new license is granted by this document.
+Copyright (C) 2026 Jesus Nava.
+
+OZKIU Community is licensed under AGPL-3.0-only.
+See [LICENSE](LICENSE) for the complete terms.
+
+This is an experimental development preview,
+provided without warranty.
+
+The separate private OZKIU product is not
+licensed by this repository.
