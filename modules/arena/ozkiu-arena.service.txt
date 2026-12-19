@@ -1,0 +1,27 @@
+[Unit]
+Description=OZKIU Arena - Juegos familiares
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=ozkiu-arena
+WorkingDirectory=/opt/ozkiu-arena
+Environment=ARENA_DB=/var/lib/ozkiu-arena/arena.sqlite3
+Environment=ARENA_PORT=8096
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/ozkiu-arena/server.py
+Restart=on-failure
+RestartSec=2s
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+RestrictSUIDSGID=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

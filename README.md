@@ -12,8 +12,9 @@ OZKIU Community is a small, experimental text assistant derived from the OZKIU R
 - Explicit, persistent memory: save, list and delete exact entries.
 - Local example configuration and a non-destructive bootstrap.
 - Automated tests and GitHub Actions checks.
+- Optional OZKIU Arena 1.3: nine local games, shared-device play, LAN rooms and offline computer opponents.
 
-The full OZKIU project is separate. Voice, family portal, chess, music, device management, network filtering and update scripts are **not included** in this edition.
+The full OZKIU project is separate. Voice, the family portal, chess tutoring, music, device management, network filtering and historical system update scripts are **not included** in this edition. Arena is a separate game module.
 
 ## Quick start
 
@@ -38,6 +39,10 @@ python3 main.py --text "olvida que me gusta el ajedrez"
 
 Memory is stored unencrypted in `memory/ozkiu.db`. It is excluded from Git. Deleting an entry is logical deletion, not secure erasure of the database or backups. This CLI is for a single trusted local user, not a multi-user or public service.
 
+## Optional: OZKIU Arena
+
+Run `python3 modules/arena/server.py` and open `http://127.0.0.1:8096/arena/`. No Ollama model is required. LAN multiplayer requires a reviewed HTTPS reverse proxy restricted to the local network. See [Arena documentation](modules/arena/README.md) for local play, testing and optional installation on a compatible full OZKIU deployment. Do not expose Arena to the public Internet.
+
 ## Development
 
 ```sh
@@ -46,6 +51,10 @@ python3 -m compileall -q core tools tests main.py
 ```
 
 Tests use temporary directories and a mocked Ollama response; no real model or hardware is required. Local inference was validated on Raspberry Pi 4 using Qwen3 0.6B. Full clean-system installation testing remains pending.
+
+## Editions
+
+OZKIU Community is the public text assistant and optional Arena module, licensed under AGPL-3.0-only. The separate personal edition contains additional household integrations and is not distributed here. Arena operates locally and does not depend on cloud inference. Cloud-model or hosted deployments are not part of this release.
 
 ## Roadmap
 

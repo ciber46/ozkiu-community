@@ -4,7 +4,7 @@
 
 Edición experimental de chat por terminal derivada del proyecto OZKIU. Permite consultar un modelo local mediante Ollama y guardar recuerdos explícitos en SQLite. No necesita paquetes Python externos.
 
-Incluye chat, memoria persistente, configuración de ejemplo y pruebas. El portal familiar, voz, ajedrez, música, Pi-hole, control de dispositivos y actualizadores permanecen fuera de esta edición.
+Incluye chat, memoria persistente, configuración de ejemplo, pruebas y el módulo opcional OZKIU Arena 1.3. El portal familiar, voz, tutor de ajedrez, música, Pi-hole, control de dispositivos y actualizadores históricos permanecen fuera de esta edición.
 
 ## Primeros pasos
 
@@ -30,6 +30,14 @@ La memoria no está cifrada; no incluyas datos sensibles. La eliminación lógic
 
 Las pruebas no ejecutan un modelo real. La inferencia local fue validada en Raspberry Pi 4 con Qwen3 0.6B. Queda pendiente una instalación desde un sistema limpio.
 
+
+## OZKIU Arena (opcional)
+
+Ejecuta `python3 modules/arena/server.py` desde la raíz y abre `http://127.0.0.1:8096/arena/`. Nueve juegos, partidas en el mismo dispositivo y rivales locales sin Ollama. Para jugar en red, configura un proxy HTTPS restringido a la LAN. Consulta [la documentación de Arena](../modules/arena/README.es.md). No expongas el servicio a Internet.
+
+## Ediciones
+
+Community es la edición pública del asistente por texto y Arena, bajo AGPL-3.0-only. Las integraciones domésticas de la edición personal no se distribuyen aquí. Arena funciona localmente y no necesita inferencia en la nube. Esta versión no incluye un despliegue alojado en la nube.
 
 ## Licencia
 
